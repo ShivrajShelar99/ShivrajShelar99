@@ -4,7 +4,7 @@
 
 `
 💻 Information Technology Undergraduate  
-🚀 Passionate Software Developer  
+🚀 Software Developer  
 💡 Open-Source Enthusiast 
 🧠 AI-Ml Web & Softwares  `
 
