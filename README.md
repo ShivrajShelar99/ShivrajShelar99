@@ -36,6 +36,13 @@
         <b>AI-Powered Online Exam Proctoring</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/ShivrajShelar99/Wordpress-Theme-CarCompany">
+        <img src="https://github.com/ShivrajShelar99/Wordpress-Theme-CarCompany/blob/main/screenshot.png" width="250px" alt="Project 3"/>
+        <br/>
+        <b>Wordpress Theme (CarCompany)</b>
+      </a>
+    </td>
   </tr>
 </table>
 
